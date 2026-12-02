@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Audit de migration Symfony — 5.1</title>
+<style>body{font-family:'Segoe UI',system-ui,sans-serif;color:#1c2333;line-height:1.6;max-width:840px;margin:0 auto;padding:32px 24px;}
+h1{font-size:1.6rem;border-bottom:3px solid #4f8cff;padding-bottom:10px;}
+h2{font-size:1.2rem;margin-top:32px;color:#163a80;}
+h3{font-size:1rem;margin-top:22px;}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.92rem;}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid #dde3ee;vertical-align:top;}
+th{background:#f0f4fb;}
+code{background:#eef1f7;padding:1px 5px;border-radius:4px;font-size:.86em;word-break:break-all;}
+blockquote{border-left:4px solid #ffb84f;background:#fff8ec;margin:14px 0;padding:10px 16px;}
+strong{color:#0f2a66;}
+@media print{body{padding:0;}h2{page-break-after:avoid;}h3{page-break-after:avoid;}}</style>
+</head>
+<body>
+<h1>Audit de migration Symfony — brouillon</h1>
+<p>*Généré le 02/12/2026 par symfony-audit.php — à relire et compléter avant livraison.*</p>
+<h2>1. Situation actuelle</h2>
+<table>
+<tr><th>Élément</th><th>Valeur</th></tr>
+<tr><td>Version Symfony</td><td>5.1</td></tr>
+<tr><td>Fin de support Symfony 5.1</td><td>à vérifier</td></tr>
+<tr><td>PHP requis (composer.json)</td><td>^7.2.9</td></tr>
+<tr><td>Paquets installés (composer.lock)</td><td>110</td></tr>
+<tr><td>Fichiers scannés</td><td>102</td></tr>
+</tbody></table>
+<blockquote>Rappel contexte : PHP 8.2 : fin des correctifs de sécurité le 31 décembre 2026. Symfony 7.4 LTS est la cible recommandée (support sécurité jusqu&#039;à nov. 2029 (LTS actuelle)).</blockquote>
+<h2>2. Verdict</h2>
+<p><strong>Le projet est sur Symfony 5.1</strong>.</p>
+<p>Chemin recommandé : <strong>5.1 → 6.4 → 7.4 LTS</strong> (mettre à jour les dépréciations à chaque saut, pas de saut direct de 2 majeurs).</p>
+<h2>3. Points bloquants et majeurs détectés</h2>
+<h3>[BLOQUANT] SensioFrameworkExtraBundle (annotations @Template/@ParamConverter/@Security) — 4 occurrence(s)</h3>
+<p><strong>Remède :</strong> Bundle retiré de Symfony 6+ : passer aux attributs #[Route], #[IsGranted], MapEntity, puis convertir annotations → attributs natifs.</p>
+<ul>
+<li><code>src/Controller/BlogController.php:71</code> — <code>* See https://symfony.com/doc/current/bundles/SensioFrameworkExtraBundle/annotations/converters.html</code></li>
+<li><code>src/Controller/BlogController.php:92</code> — <code>* See https://symfony.com/doc/current/bundles/SensioFrameworkExtraBundle/annotations/converters.html#doctrine-conve</code></li>
+<li><code>config/bundles.php:7</code> — <code>Sensio\Bundle\FrameworkExtraBundle\SensioFrameworkExtraBundle::class =&gt; [&#039;all&#039; =&gt; true],</code></li>
+<li><code>composer.json</code> — <code>require: sensio/framework-extra-bundle</code></li>
+</ul>
+<h3>[MAJEUR] Routes en annotations @Route — 19 occurrence(s)</h3>
+<p><strong>Remède :</strong> Convertir en attributs PHP #[Route(...)] (symfony/maker peut aider : annotations -&gt; attributs).</p>
+<ul>
+<li><code>src/Controller/Admin/BlogController.php:34</code> — <code>* @Route(&quot;/admin/post&quot;)</code></li>
+<li><code>src/Controller/Admin/BlogController.php:53</code> — <code>* @Route(&quot;/&quot;, methods=&quot;GET&quot;, name=&quot;admin_index&quot;)</code></li>
+<li><code>src/Controller/Admin/BlogController.php:54</code> — <code>* @Route(&quot;/&quot;, methods=&quot;GET&quot;, name=&quot;admin_post_index&quot;)</code></li>
+<li><code>src/Controller/Admin/BlogController.php:66</code> — <code>* @Route(&quot;/new&quot;, methods=&quot;GET|POST&quot;, name=&quot;admin_post_new&quot;)</code></li>
+<li><code>src/Controller/Admin/BlogController.php:114</code> — <code>* @Route(&quot;/{id&lt;\d+&gt;}&quot;, methods=&quot;GET&quot;, name=&quot;admin_post_show&quot;)</code></li>
+<li><code>src/Controller/Admin/BlogController.php:130</code> — <code>* @Route(&quot;/{id&lt;\d+&gt;}/edit&quot;, methods=&quot;GET|POST&quot;, name=&quot;admin_post_edit&quot;)</code></li>
+<li><code>src/Controller/Admin/BlogController.php:155</code> — <code>* @Route(&quot;/{id}/delete&quot;, methods=&quot;POST&quot;, name=&quot;admin_post_delete&quot;)</code></li>
+<li><code>src/Controller/BlogController.php:32</code> — <code>* @Route(&quot;/blog&quot;)</code></li>
+<li>… et 11 autre(s)</li>
+</ul>
+<h3>[MAJEUR] Annotations Doctrine/Security en commentaires PHPDoc — 57 occurrence(s)</h3>
+<p><strong>Remède :</strong> Convertir en attributs natifs #[ORM\...], #[Assert\...], etc. (script maker:doctrine:convert-annotations).</p>
+<ul>
+<li><code>src/Entity/Comment.php:19</code> — <code>* @ORM\Entity</code></li>
+<li><code>src/Entity/Comment.php:20</code> — <code>* @ORM\Table(name=&quot;symfony_demo_comment&quot;)</code></li>
+<li><code>src/Entity/Comment.php:36</code> — <code>* @ORM\Id</code></li>
+<li><code>src/Entity/Comment.php:37</code> — <code>* @ORM\GeneratedValue</code></li>
+<li><code>src/Entity/Comment.php:38</code> — <code>* @ORM\Column(type=&quot;integer&quot;)</code></li>
+<li><code>src/Entity/Comment.php:45</code> — <code>* @ORM\ManyToOne(targetEntity=&quot;Post&quot;, inversedBy=&quot;comments&quot;)</code></li>
+<li><code>src/Entity/Comment.php:46</code> — <code>* @ORM\JoinColumn(nullable=false)</code></li>
+<li><code>src/Entity/Comment.php:53</code> — <code>* @ORM\Column(type=&quot;text&quot;)</code></li>
+<li>… et 49 autre(s)</li>
+</ul>
+<h3>[MAJEUR] security.encoders (config YAML) — 1 occurrence(s)</h3>
+<p><strong>Remède :</strong> Renommé password_hashers depuis Symfony 6.</p>
+<ul>
+<li><code>config/packages/security.yaml:2</code> — <code>encoders:</code></li>
+</ul>
+<h3>[MINEUR] Chargement de routes &quot;type: annotation&quot; — 2 occurrence(s)</h3>
+<p><strong>Remède :</strong> Utiliser attribute ou les fichiers de routes par bundle (S6+).</p>
+<ul>
+<li><code>config/packages/doctrine.yaml:15</code> — <code>type: annotation</code></li>
+<li><code>config/routes/annotations.yaml:3</code> — <code>type: annotation</code></li>
+</ul>
+<h2>4. Plan de migration proposé</h2>
+<ol>
+<li>Monter PHP d&#039;abord si nécessaire (cible : PHP &gt;= 8.2, idéalement 8.3).</li>
+<li>Passer sur la dernière 5.1.x du projet actuel et purger les dépréciations (<code>bin/console</code> en mode debug, <code>phpunit</code>, var/logs).</li>
+<li>Convertir annotations → attributs, retirer les bundles morts (Sensio, SwiftMailer, FOSUser si présents).</li>
+<li>Saut vers 6.4 : mettre à jour recipes (composer recipes:update), corriger la config (encoders → password_hashers, etc.).</li>
+<li>Saut vers 7.4 : retirer les dépréciations 6.4, monter les bundles, retester.</li>
+<li>CI : lancer la suite de tests à chaque étape, rollback tagué.</li>
+</ol>
+<h2>5. Estimation indicative</h2>
+<p><strong>~5 jour(s) de travail</strong> (base version : 2 j + taille projet : 1 j + points détectés : 2 j). Estimation automatique à affiner selon la couverture de tests et les dépendances tierces.</p>
+<h2>6. À vérifier manuellement (non couvert par le scanner)</h2>
+<ul>
+<li>Dépréciations visibles seulement à l&#039;exécution (lancer <code>bin/console</code> et la suite de tests avec logs).</li>
+<li>Bundles tiers sans version compatible 7.4 (checker : <code>composer outdated --direct</code>, symfony/check-composer-requirements).</li>
+<li>JavaScript/CSS (webpack encore / asset mapper) et intégrations externes (paiement, SSO).</li>
+</ul>
+</body>
+</html>
