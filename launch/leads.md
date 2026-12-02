@@ -51,6 +51,16 @@ encore sur 5.4/6.4 à chiffrer pour vos clients ».
 
 ## Journal des contacts
 
-| Date | Société | Contact | Canal | Statut |
+| Date | Société / thread | Contact | Canal | Statut |
 |---|---|---|---|---|
-| (à remplir) | | | | |
+| 02/12 | Ultra Premium Direct (groupe Inspired, Bordeaux) — recrute backend Symfony/Sylius | via site | Jooble → mail froid | à contacter |
+| 02/12 | Éditeur (groupe Mistertemp) — « modernisation du socle applicatif, migration vers Symfony » | via site | Meteojob → mail froid | à contacter |
+| 02/12 | Scale-up avec monolithe « PHP 8 / Symfony 6.4, migration vers Symfony 7 » | via annonce | Jooble (retrouver l'annonce) | à identifier |
+| 02/12 | r/symfony « Using Rector to upgrade legacy Symfony 3.4 to 7 » — reddit.com/r/symfony/comments/1h0fn6s | OP | réponse conseil + mention | à poster |
+| 02/12 | r/PHP « How to Upgrade Symfony Apps with Confidence » — reddit.com/r/PHP/comments/1khnh3s | OP | réponse conseil + mention | à poster |
+| 02/12 | Agences (liste derniercri.io) — cibler celles sans offre migration | CTO | mail froid partenaire | 10 à lister |
+
+### Nouveaux canaux validés le 02/12
+- **France Travail** : candidat.francetravail.fr/offres/emploi/developpeur-symfony — offres vérifiées, sociétés identifiables.
+- **LinkedIn Jobs** : fr.linkedin.com/jobs/developpeur-symfony-emplois — 2 000+ offres/jour (filtrer « migration », « legacy », « PHP 7 »).
+- **Free-Work** : 1 335 missions PHP/Symfony — créer le profil dev (gratuit, sans commission).

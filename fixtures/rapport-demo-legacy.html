@@ -29,6 +29,8 @@ strong{color:#0f2a66;}
 </tbody></table>
 <blockquote>Rappel contexte : PHP 8.2 : fin des correctifs de sécurité le 31 décembre 2026. Symfony 7.4 LTS est la cible recommandée (support sécurité jusqu&#039;à nov. 2029 (LTS actuelle)).</blockquote>
 <h2>2. Verdict</h2>
+<blockquote>⚠️ <strong>PHP &lt; 8.2 requis par composer.json (^7.2.9)</strong> : PHP 8.2 lui-même perd ses correctifs de sécurité le 31 décembre 2026 — la montée PHP fait partie du chantier, pas une option.</blockquote>
+<blockquote>⚠️ <strong>Symfony 5.1 est une branche standard (non LTS)</strong> : cycle de support court (~8 mois). La cible doit être une branche .4 : <strong>5.4</strong> puis 7.4 LTS.</blockquote>
 <p><strong>Le projet est sur Symfony 5.1</strong>.</p>
 <p>Chemin recommandé : <strong>5.1 → 6.4 → 7.4 LTS</strong> (mettre à jour les dépréciations à chaque saut, pas de saut direct de 2 majeurs).</p>
 <h2>3. Points bloquants et majeurs détectés</h2>

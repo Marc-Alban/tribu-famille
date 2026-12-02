@@ -251,6 +251,18 @@ $md .= "| Fichiers scannés | $scanned |\n";
 $md .= "\n> Rappel contexte : " . PHP_EOL_DATE . ". Symfony " . TARGET . " LTS est la cible recommandée (support sécurité jusqu'à " . SYMFONY_EOL[TARGET] . ").\n\n";
 
 $md .= "## 2. Verdict\n\n";
+$warnings = [];
+// PHP < 8.2 : EOL 31/12/2026
+if (preg_match('/^[><~^=\s]*(7\.\d+|8\.[01])($|[^0-9])/', $phpReq)) {
+    $warnings[] = "**PHP < 8.2 requis par composer.json ($phpReq)** : PHP 8.2 lui-même perd ses correctifs de sécurité le 31 décembre 2026 — la montée PHP fait partie du chantier, pas une option.";
+}
+// branche Symfony non-LTS (X.0-X.3) : cycle court (bugs ~8 mois)
+if ($symfonyMinor < 4 && $symfonyMajor >= 5) {
+    $warnings[] = "**Symfony $symfonyBranch est une branche standard (non LTS)** : cycle de support court (~8 mois). La cible doit être une branche .4 : **" . ($symfonyMajor) . ".4** puis " . TARGET . " LTS.";
+}
+if ($warnings) {
+    foreach ($warnings as $w) { $md .= "> ⚠️ $w\n\n"; }
+}
 if ($symfonyMajor >= 7) {
     $md .= "Le projet est déjà sur Symfony 7. L'audit se concentre sur les dépréciations restantes et la montée PHP.\n\n";
 } else {
