@@ -22,6 +22,8 @@ En option : réalisation de la migration (à partir de 490 €, chiffrée par l'
 
 **Mon profil :** développeur PHP/Symfony (PHP 8.2, Symfony, Composer, tests), je travaille sur les migrations legacy. Code traité en lecture seule, suppression sur demande, NDA possible.
 
+**Exemple concret :** un rapport type généré sur un vrai projet Symfony 2019 est visible ici → https://milletmarcalban.fr/symfony-rescue/exemple-rapport.html
+
 ## Tags Malt
 `symfony` `php` `migration` `mise à jour` `audit` `legacy` `refactoring`
 

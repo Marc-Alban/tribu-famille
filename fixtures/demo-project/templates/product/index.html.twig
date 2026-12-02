@@ -1,0 +1,8 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <h1>{{ 'product.count'|transchoice(products|length) }}</h1>
+    {% for p in products %}
+        {{ p.name }}
+    {% endfor %}
+{% endblock %}

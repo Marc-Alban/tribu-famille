@@ -1,0 +1,10 @@
+security:
+    encoders:
+        App\Entity\User: bcrypt
+
+    providers:
+        users_in_memory: { memory: null }
+
+    firewalls:
+        main:
+            anonymous: lazy

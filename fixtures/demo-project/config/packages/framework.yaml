@@ -1,0 +1,5 @@
+framework:
+    templating:
+        engines: ['twig']
+
+    secret: '%env(APP_SECRET)%'

@@ -13,6 +13,8 @@ I'm doing fixed-price migration audits: I scan your codebase and deliver a repor
 
 **Launch price: $99** (goes to $149 after 5 clients). Payment upfront, full refund if the report is useless to you. Optional: I do the migration itself afterwards, quoted from the audit.
 
+Sample report (generated on Symfony's own 2019 demo app): https://milletmarcalban.fr/symfony-rescue/exemple-rapport.html
+
 DM me or comment and I'll get back within a few hours.
 
 *(NB r/forhire : publier un mardi-jeudi matin UTC pour la visibilité. Vérifier les règles du sub avant de poster.)*
@@ -28,6 +30,8 @@ DM me or comment and I'll get back within a few hours.
 J'ai lancé un audit de migration à prix fixe : 99 €, rapport sous 48 h, avec chaque point bloquant (fichier + ligne + remède), le chemin de migration et une estimation en jours-homme.
 
 Objectif : vous permettre de DÉCIDER (migrer / refactorer / réécrire) sans engager un chantier.
+
+Exemple de rapport réel (projet Symfony 2019) : https://milletmarcalban.fr/symfony-rescue/exemple-rapport.html
 
 Lien en commentaire. 5 places au prix de lancement. »
 
@@ -50,9 +54,11 @@ Vous avez peut-être des applis clients encore sur Symfony 5.4 ou 6.4 — PHP 8.
 
 Je propose un audit de migration à prix fixe (99 €) : chaque point bloquant identifié (fichier, ligne, remède), chemin de migration et estimation en jours-homme. Livré sous 48 h — pratique pour chiffrer un chantier client proprement.
 
+Exemple de rapport réel sur un projet Symfony 2019 : https://milletmarcalban.fr/symfony-rescue/exemple-rapport.html
+
 Si ça parle à un de vos projets, je vous montre un rapport type en 5 min.
 
-Marc-Alban Millet — milletmarcalban.fr
+Marc-Alban Millet — https://milletmarcalban.fr/symfony-rescue/
 
 ---
 
