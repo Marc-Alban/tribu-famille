@@ -64,3 +64,56 @@ encore sur 5.4/6.4 à chiffrer pour vos clients ».
 - **France Travail** : candidat.francetravail.fr/offres/emploi/developpeur-symfony — offres vérifiées, sociétés identifiables.
 - **LinkedIn Jobs** : fr.linkedin.com/jobs/developpeur-symfony-emplois — 2 000+ offres/jour (filtrer « migration », « legacy », « PHP 7 »).
 - **Free-Work** : 1 335 missions PHP/Symfony — créer le profil dev (gratuit, sans commission).
+
+## Prospects prioritaires ajoutés le 02/12 — signaux publics récents
+
+| Priorité | Prospect | Signal | Contact / action | Source |
+|---|---|---|---|---|
+| A | Client français recruté via TalenX | Monolithe PHP 8 / Symfony 6.4 explicitement « en cours de migration vers Symfony 7 » | Passer par l'annonce ou le formulaire de candidature ; proposer l'audit au tech lead, pas au candidat | https://www.pmejob.fr/emploi/backend-developper-paris-1182292 |
+| A | Webnet Lille | Recrutement PHP-Symfony ; annonce et communication mentionnent Symfony 6.4 avec migration vers Symfony 7 | `info@webnet.fr` ; angle partenariat / sous-traitance d'audit | https://www.webnet.fr/actualites/expertise-symfony-lille |
+| A | Overblog / Webedia Toulouse | Offre publique mentionnant une migration vers Symfony 4 sur une plateforme à fort trafic | `contact@over-blog.com` ; angle diagnostic d'un legacy avant reprise | https://www.wizbii.com/company/webedia/job/developpeur-se-symfony-cdi |
+| B | Efficience IT | Agence Symfony qui reprend des projets existants et réalise déjà des audits techniques | `contact@itefficience.com` ; proposer un audit blanc à prix fixe pour leurs devis | https://www.itefficience.com/contact |
+| B | La Couleur du Zèbre | Agence Symfony / PME, contact direct publié | `contact@lacouleurduzebre.com` ; angle outil de chiffrage legacy à 99 € | https://www.lacouleurduzebre.com/symfony/ |
+| B | Aventique | Agence Symfony PHP/API, contact direct publié | `contact@aventique.com` ; angle capacité d'absorption des audits ponctuels | https://aventique.paris/agence-symfony/ |
+
+> Ces signaux sont des opportunités, pas des clients acquis. Ne pas envoyer de masse : 5 contacts maximum par jour, personnaliser la première phrase et respecter les demandes de désinscription.
+
+### Journal d'envoi — campagne lancée le 02/12
+
+| Contact | Statut |
+|---|---|
+| TU Lab | ✉️ envoyé 02/12 (4e brouillon prêt) — relance J+2 le 04/12 |
+| Agence-App | ✉️ envoyé 02/12 |
+| Aventique | ✉️ envoyé 02/12 |
+| Beyonds | ✉️ envoyé 02/12 |
+| Rhyolite | en attente (vague 2, 03/12) |
+| SFI, Tsuki Dev, La Couleur du Zèbre, WAKA, Inodia | vague 2 (03/12) |
+
+### Nouveaux leads trouvés le 02/12 (boucle 9h suivante)
+
+| Priorité | Prospect | Signal | Contact | Source |
+|---|---|---|---|---|
+| A | BEETWEEN | recrute dev full stack PHP Symfony | annonce France Travail | candidat.francetravail.fr |
+| A | ALTECA (Strasbourg) | ingénieur dev PHP Symfony | annonce France Travail | candidat.francetravail.fr |
+
+> Marché : Symfony 8.2 vient de sortir (fil r/PHP sur le blog officiel). Argument inchangé — la cible des projets legacy reste **7.4 LTS** (8.x est pour les projets à jour). PHP 8.2 EOL 31/12/2026 confirmé par plusieurs sources (iones.io, wolf-tech.io).
+
+## Prospection élargie — 10 nouvelles cibles à traiter
+
+> Liste préparée le 02/12/2026 à partir de pages publiques. Priorité aux agences qui reprennent,
+> maintiennent ou modernisent des applications Symfony. Envoyer 5 messages maximum aujourd'hui,
+> puis 5 demain, avec une phrase personnalisée. Les formulaires sont à utiliser si aucun email public
+> n'est disponible.
+
+| Priorité | Prospect | Contact public | Angle personnalisé | Source |
+|---|---|---|---|---|
+| A | TU Lab / Agence Trait d'Union | `contact@tu-lab.fr` | reprise et maintenance d'applications Symfony ; audit blanc pour chiffrer les reprises | https://www.tu-lab.fr/ |
+| A | Agence-App | `contact@agence-app.com` | l'agence propose explicitement migration et audit Symfony ; proposer une capacité ponctuelle à prix fixe | https://agence-app.com/ |
+| A | Aventique | `contact@aventique.com` | agence PHP/API ; proposer l'audit amont avant devis ou reprise | https://aventique.paris/agence-symfony/ |
+| A | Beyonds | `contact@beyonds.fr` | agence Symfony parisienne ; outil rapide pour qualifier les applications existantes | https://www.beyonds.fr/agence-symfony-paris/ |
+| A | Rhyolite | `hello@rhyolite.fr` | plateformes critiques et scale-ups ; proposer un pré-chiffrage de migration sous 48 h | https://www.rhyolite.fr/agences/paris/ |
+| B | SFI | `sfi@sfi.fr` | reprise et audit de projets Symfony existants ; sous-traitance d'un scan initial | https://www.sfi.fr/agence-symfony-saint-etienne-developpeur-symfony/ |
+| B | Tsuki Dev | `contact@tsukidev.fr` | reprise de projets vieillissants et TMA ; proposer un audit de cadrage à 99 € | https://tsukidev.fr/developpement-symfony/ |
+| B | La Couleur du Zèbre | `contact@lacouleurduzebre.com` | agence Symfony/PME ; rapport court pour sécuriser les devis de modernisation | https://www.lacouleurduzebre.com/symfony/ |
+| B | WAKA | formulaire du site | reprise, audit et mises à niveau Symfony ; proposer un partenariat d'overflow | https://agence-waka.fr/agence-symfony/ |
+| B | Inodia | formulaire du site | développement Symfony et maintenance ; proposer un diagnostic externalisé avant chiffrage | https://www.inodia.fr/agence-specialisee-symfony/ |

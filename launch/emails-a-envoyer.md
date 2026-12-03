@@ -4,7 +4,7 @@
 > boîte mail, **5/jour maximum** (au-delà : risque de spam). Copier, adapter la première
 > ligne si besoin, envoyer. Relance polie à J+4 si pas de réponse (modèle en bas).
 
-## Liste d'envoi (7 adresses vérifiées)
+## Liste d'envoi (10 adresses vérifiées)
 
 | # | Adresse | Source publique | Angle |
 |---|---|---|---|
@@ -15,6 +15,9 @@
 | 5 | contact@agencegalopins.com | annuaire anaska.fr | petite structure → sensibilité prix 99 € |
 | 6 | contact@148.fr | annuaire anaska.fr | agence parisienne |
 | 7 | contact@latelier-conceptionweb.com | annuaire anaska.fr | petite structure |
+| 8 | info@webnet.fr | webnet.fr / rapport public | Symfony 6.4 → 7, angle partenariat |
+| 9 | contact@over-blog.com | politique publique Overblog/Webedia | plateforme historique, angle diagnostic avant migration |
+| 10 | contact@itefficience.com | site officiel Efficience IT | reprise de projets + audit technique |
 
 ## L'email (copier-coller — objet + corps)
 
@@ -35,6 +38,44 @@ https://milletmarcalban.fr/symfony-rescue/exemple-rapport.html
 Si ça parle à un de vos projets, je vous montre un rapport type en 5 min.
 
 Marc-Alban Millet — https://milletmarcalban.fr/symfony-rescue/
+
+## Variantes personnalisées pour les nouveaux prospects
+
+### Webnet
+
+Bonjour,
+
+J'ai vu que Webnet Lille renforce son pôle PHP-Symfony et accompagne des projets en Symfony 6.4 avec migration vers Symfony 7. Je propose un audit externalisé à prix fixe (99 €) : bloqueurs fichier/ligne, chemin de migration et estimation en jours-homme sous 48 h. Cela peut servir de pré-chiffrage rapide sur les projets legacy avant de mobiliser une équipe.
+
+Exemple : https://milletmarcalban.fr/symfony-rescue/exemple-rapport.html
+
+Est-ce qu'un format de test sur un prochain dossier vous intéresserait ?
+
+Marc-Alban Millet
+
+### Overblog / Webedia
+
+Bonjour,
+
+J'ai vu passer une recherche mentionnant une migration Symfony sur la plateforme Overblog. Je propose un audit court à prix fixe (99 €) pour objectiver les risques d'un ancien socle avant de lancer un chantier : dépendances, configuration, incompatibilités et estimation du chemin de migration.
+
+Exemple : https://milletmarcalban.fr/symfony-rescue/exemple-rapport.html
+
+Si le sujet est suivi par une autre équipe, pouvez-vous me rediriger vers le responsable technique ?
+
+Marc-Alban Millet
+
+### Efficience IT
+
+Bonjour,
+
+Votre site indique que vous reprenez régulièrement des projets Symfony existants et réalisez des audits techniques. Je propose un audit de migration standardisé, livré sous 48 h et facturé 99 €, utile pour chiffrer rapidement un dossier client legacy avant de mobiliser l'équipe.
+
+Exemple : https://milletmarcalban.fr/symfony-rescue/exemple-rapport.html
+
+Ouvert à un échange de 10 minutes pour voir si cela complète votre offre ?
+
+Marc-Alban Millet
 
 **Variante petite agence (5, 7)** : ajouter en 2e ligne : « À 99 € le rapport, c'est aussi
 un outil de devis réutilisable pour vos prochains chiffrages legacy. »
