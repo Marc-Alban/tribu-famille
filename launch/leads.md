@@ -98,6 +98,16 @@ encore sur 5.4/6.4 à chiffrer pour vos clients ».
 
 > Marché : Symfony 8.2 vient de sortir (fil r/PHP sur le blog officiel). Argument inchangé — la cible des projets legacy reste **7.4 LTS** (8.x est pour les projets à jour). PHP 8.2 EOL 31/12/2026 confirmé par plusieurs sources (iones.io, wolf-tech.io).
 
+### Jour 2 — 03/12/2026 (boucle 9h)
+
+| Action | Détail | Statut |
+|---|---|---|
+| Vague 2 emails | Rhyolite, SFI, Tsuki Dev, La Couleur du Zèbre, WAKA (5 max) | à faire ce matin |
+| Relance TU Lab | J+2 = 04/12, message de relance dans emails-a-envoyer.md | demain |
+| Nouveau thread Reddit à alimenter | r/PHP « Symfony + PHP 8.4: modernizing an existing app without rewriting everything » — reddit.com/r/PHP/comments/1vp3liv (répondre d'abord conseil, mention exemple-rapport ensuite) | à poster |
+| Thread Reddit en réserve | r/PHP « Refactoring an old PHP application, Rector or AI? » — /comments/1uwi382 (OP a migré 5→8 avec Rector) | en file |
+| Ventes Stripe | lien actif (HTTP 200) ; comptage impossible sans clé API (retirée du disque — vérifier dans le dashboard Stripe) | à vérifier par toi |
+
 ## Prospection élargie — 10 nouvelles cibles à traiter
 
 > Liste préparée le 02/12/2026 à partir de pages publiques. Priorité aux agences qui reprennent,
