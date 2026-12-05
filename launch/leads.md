@@ -108,6 +108,16 @@ encore sur 5.4/6.4 à chiffrer pour vos clients ».
 | Thread Reddit en réserve | r/PHP « Refactoring an old PHP application, Rector or AI? » — /comments/1uwi382 (OP a migré 5→8 avec Rector) | en file |
 | Ventes Stripe | lien actif (HTTP 200) ; comptage impossible sans clé API (retirée du disque — vérifier dans le dashboard Stripe) | à vérifier par toi |
 
+### Jour 4 — 05/12/2026 (boucle 9h)
+
+| Action | Détail | Statut |
+|---|---|---|
+| ⚠️ Statuts vague 2 inconnus | aucune mise à jour du journal depuis les 4 envois du 02/12 : Rhyolite/SFI/Tsuki/Zèbre/WAKA envoyés ? Le journal doit dire oui/non | à mettre à jour |
+| Relance TU Lab | J+2 dépassé (prévue 04/12) — envoyer AUJOURD'HUI le modèle « Relance J+4 » adapté | en retard |
+| Relance J+4 des 4 premiers | envoyés le 02/12 → dernière relance le 06/12 si silence | demain |
+| Reddit | file inchangée : 1vp3liv (priorité), 1uwi382 (réserve) | à poster |
+| Nouveau lead | fil « Symfony 6.4.40 released » (r/symfony/comments/1tii1xs) : signal que beaucoup de projets restent en 6.4 — commenter utilement | optionnel |
+
 ## Prospection élargie — 10 nouvelles cibles à traiter
 
 > Liste préparée le 02/12/2026 à partir de pages publiques. Priorité aux agences qui reprennent,
