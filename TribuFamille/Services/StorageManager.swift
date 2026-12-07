@@ -237,7 +237,7 @@ class StorageManager: ObservableObject {
                 appleEmail: email
             )
             payload = try await CloudSyncService.shared.createFamily(
-                name: "Willet Family",
+                name: "Tribu Famille",
                 code: targetCode,
                 password: targetPassword,
                 creator: creator
@@ -281,7 +281,7 @@ class StorageManager: ObservableObject {
 
         self.currentMember = me
         self.tribeCode = currentPayload.code
-        self.tribeName = currentPayload.name.isEmpty ? "Willet Family" : currentPayload.name
+        self.tribeName = currentPayload.name.isEmpty ? "Tribu Famille" : currentPayload.name
         self.tribePassword = currentPayload.password
         self.members = currentPayload.members
         self.events = currentPayload.events

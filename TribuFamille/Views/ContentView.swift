@@ -57,7 +57,7 @@ struct ContentView: View {
                 .ignoresSafeArea()
 
             VStack(spacing: 0) {
-                // TOP HEADER WILLET FAMILY STYLE LUXE
+                // TOP HEADER TRIBU FAMILLE STYLE LUXE
                 HStack(alignment: .center) {
                     HStack(spacing: 10) {
                         // BADGE LOGO W
@@ -76,7 +76,7 @@ struct ContentView: View {
 
                         VStack(alignment: .leading, spacing: 2) {
                             HStack(spacing: 6) {
-                                Text(storage.tribeName.isEmpty ? "Willet Family" : storage.tribeName)
+                                Text(storage.tribeName.isEmpty ? "Tribu Famille" : storage.tribeName)
                                     .font(.system(size: 18, weight: .black))
                                     .foregroundColor(.white)
                                     .lineLimit(1)
@@ -664,7 +664,7 @@ struct WelcomeAuthView: View {
             VStack(spacing: 0) {
                 Spacer()
 
-                // LOGO CREST & IDENTITY (WILLET FAMILY FIGMA LUXE)
+                // LOGO CREST & IDENTITY (TRIBU FAMILLE FIGMA LUXE)
                 VStack(spacing: 16) {
                     ZStack {
                         Circle()
@@ -682,7 +682,7 @@ struct WelcomeAuthView: View {
                     }
 
                     VStack(spacing: 6) {
-                        Text("Willet Family")
+                        Text("Tribu Famille")
                             .font(.system(size: 30, weight: .bold))
                             .foregroundColor(Color(red: 0.973, green: 0.980, blue: 0.988))
 
@@ -821,7 +821,7 @@ struct WelcomeAuthView: View {
         var authError: NSError?
 
         if context.canEvaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, error: &authError) {
-            let reason = "Authentifiez-vous pour accéder à votre espace Willet Family"
+            let reason = "Authentifiez-vous pour accéder à votre espace Tribu Famille"
             context.evaluatePolicy(.deviceOwnerAuthenticationWithBiometrics, localizedReason: reason) { success, evalError in
                 DispatchQueue.main.async {
                     if success {
