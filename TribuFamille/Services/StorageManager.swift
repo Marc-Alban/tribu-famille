@@ -2,6 +2,9 @@ import Foundation
 import Combine
 import SwiftUI
 import Contacts
+import os
+
+private let logger = Logger(subsystem: "fr.tribufamille.app", category: "Storage")
 
 @MainActor
 class StorageManager: ObservableObject {
@@ -468,7 +471,7 @@ class StorageManager: ObservableObject {
         } catch {
             self.isSyncing = false
             self.syncError = error.localizedDescription
-            print("Erreur de synchronisation pull: \(error)")
+            logger.error("Erreur de synchronisation pull: \(error)")
         }
     }
 
@@ -490,7 +493,7 @@ class StorageManager: ObservableObject {
             do {
                 try await CloudSyncService.shared.saveFamily(payload: payload)
             } catch {
-                print("Erreur de synchronisation push: \(error)")
+                logger.error("Erreur de synchronisation push: \(error)")
             }
         }
     }

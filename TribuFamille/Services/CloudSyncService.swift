@@ -1,4 +1,7 @@
 import Foundation
+import os
+
+private let logger = Logger(subsystem: "fr.tribufamille.app", category: "CloudSync")
 
 enum FamilyError: LocalizedError {
     case alreadyExists
@@ -84,7 +87,7 @@ class CloudSyncService {
             let payload = try jsonDecoder.decode(FamilyPayload.self, from: data)
             return payload
         } catch {
-            print("Erreur décodage FamilyPayload: \(error)")
+            logger.error("Erreur décodage FamilyPayload: \(error)")
             return nil
         }
     }
