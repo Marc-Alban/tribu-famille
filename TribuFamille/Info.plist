@@ -5,7 +5,7 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>fr</string>
     <key>CFBundleDisplayName</key>
-    <string>Willet Family</string>
+    <string>Tribu Famille</string>
     <key>CFBundleExecutable</key>
     <string>$(EXECUTABLE_NAME)</string>
     <key>CFBundleIdentifier</key>
@@ -25,13 +25,13 @@
     <key>UIRequiresFullScreen</key>
     <true/>
     <key>NSCameraUsageDescription</key>
-    <string>Willet Family utilise l'appareil photo pour ajouter des photos et souvenirs au journal de famille.</string>
+    <string>Tribu Famille utilise l'appareil photo pour ajouter des photos et souvenirs au journal de famille.</string>
     <key>NSPhotoLibraryUsageDescription</key>
-    <string>Willet Family accède à vos photos pour partager vos souvenirs précieux avec la famille.</string>
+    <string>Tribu Famille accède à vos photos pour partager vos souvenirs précieux avec la famille.</string>
     <key>NSFaceIDUsageDescription</key>
-    <string>Willet Family utilise Face ID pour sécuriser l'accès à votre espace familial et vous connecter instantanément.</string>
+    <string>Tribu Famille utilise Face ID pour sécuriser l'accès à votre espace familial et vous connecter instantanément.</string>
     <key>NSContactsUsageDescription</key>
-    <string>Willet Family accède à vos contacts pour retrouver automatiquement les dates d'anniversaires de vos proches.</string>
+    <string>Tribu Famille accède à vos contacts pour retrouver automatiquement les dates d'anniversaires de vos proches.</string>
     <key>UILaunchScreen</key>
     <dict/>
     <key>UIRequiredDeviceCapabilities</key>
