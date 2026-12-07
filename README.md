@@ -31,3 +31,29 @@ Application mobile **100% Native iOS (Swift / SwiftUI)** développée pour réun
 - **Projet Xcode :** `TribuFamille.xcodeproj`
 - **Bundle ID :** `fr.tribufamille.app`
 - **Déploiement CI/CD :** GitHub Actions (`macos-latest` runner gratuit) + Fastlane vers Apple TestFlight.
+
+---
+
+### 📦 Installation
+1. Installer **Xcode 15+** (macOS 13+) avec les SDK **iOS 17+**.
+2. Cloner le dépôt puis ouvrir le projet :
+   ```bash
+   git clone <url-du-dépôt>
+   cd tribu-famille
+   open TribuFamille.xcodeproj
+   ```
+3. Sélectionner une cible iOS 17+ (simulateur ou appareil) et lancer (`Cmd+R`).
+
+Aucune dépendance tierce : le projet compile avec les frameworks système uniquement.
+
+---
+
+### ⚙️ Configuration
+Les variables d'environnement attendues (Supabase, App Store Connect) sont listées dans **`.env.example`** :
+
+```bash
+cp .env.example .env   # puis renseigner les valeurs
+```
+
+* Le fichier `.env` est ignoré par git : ne jamais y mettre de clés réelles et ne jamais le committer.
+* En CI (GitHub Actions), les identifiants App Store Connect sont fournis via les secrets du dépôt (`ASC_KEY_ID`, `ASC_ISSUER_ID`, `ASC_PRIVATE_KEY_BASE64`, …) — voir `.github/workflows/deploy-ios.yml`.
